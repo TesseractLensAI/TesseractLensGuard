@@ -3,7 +3,9 @@ message: "If you use this software, please cite it as below."
 authors:
   - family-names: "Delgado"
     given-names: "Saúl"
+    alias: "TesseractLensAI"
 title: "TesseractLensGuard"
 version: 1.0.0
 date-released: 2026-11-05
-url: "https://github.com/TesseractLensAI/TesseractLensGuard"
+url: "https://github.com/TesseractGuard/TesseractLensGuard"
+license: "Apache-2.0"
