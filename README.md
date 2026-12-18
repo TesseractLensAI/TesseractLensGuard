@@ -95,14 +95,17 @@ Preserves Generation Stability: Prevents entropy explosions and infinite repetit
 Enforces Output Safety: Provides real-time, deterministic bounds to keep model output aligned with safety baseline boundaries.
 
 
-⚖️ Dual Licensing
-TesseractLensGuard is dual-licensed under open-source and commercial license terms:
-Open Source (AGPLv3): Free for open-source projects, academic research, and community developers under the terms of the GNU Affero General Public License v3.0. Any derivative work or network service incorporating this code must also be open-sourced under AGPLv3.
+## ⚖️ License Tesseract Lens Guard 
 
+TesseractLensGuard is licensed under the Apache License, Version 2.0. You may obtain a copy of the license at:
+https://www.apache.org/licenses/LICENSE-2.0
 
-Commercial / Enterprise License: If you are an enterprise company seeking to integrate TesseractGuard into closed-source corporate proxies, proprietary internal tools, or commercial SaaS extensions without AGPLv3 open-source obligations, a commercial license is required.
-📩 For commercial licensing, enterprise quotes, and custom integration terms, please contact: TesseractLensAI@gmail.com
-📜 Citation & License
-License: GNU AGPLv3 Dual License
-Author: Saul Delgado (Tesseract Lens AI)
-Citation: See CITATION.cff for bibtex and metadata attribution.
+This allows for free use, modification, and distribution—including in commercial and closed-source projects—provided you include the original copyright notice, license text, and state any significant changes made.
+
+📩 For enterprise support, custom integration terms, or inquiries, please contact: TesseractLensAI@gmail.com
+
+### 📜 Citation & License
+
+* **License:** Apache License 2.0
+* **Copyright:** © 2026 Saul Delgado (Tesseract Lens AI)
+* **Citation:** See `CITATION.cff` for BibTeX and metadata attribution.
