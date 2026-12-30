@@ -95,6 +95,20 @@ Prevents Model Hijacking: Clamps extreme representation drifts caused by adversa
 Preserves Generation Stability: Prevents entropy explosions and infinite repetition loops without requiring full model retraining or re-prompting.
 Enforces Output Safety: Provides real-time, deterministic bounds to keep model output aligned with safety baseline boundaries.
 
+## Formal Verification (Lean 4)
+
+The deterministic geometric core of the Tesseract Lens framework is formally verified in pure Lean 4 (`TesseractLens_Starter.lean`) with **zero external dependencies** (no `mathlib` required).
+
+**Verified properties include:**
+- `Vertex4D` topology: exactly **16 vertices** and **32 undirected edges**
+- Symmetry and bounds invariants for the core hypercube structure
+- Clean axiom check via `#print axioms` with no `sorry` placeholders
+
+### Reproduce / Verify
+1. Open [`live.lean-lang.org`](https://live.lean-lang.org/) in your browser.
+2. Paste the contents of `TesseractLens_Starter.lean` into the editor.
+3. Confirm the InfoView shows zero errors and no `sorry` warnings.
+
 
 ## ⚖️ License Tesseract Lens Guard 
 
