@@ -1,4 +1,5 @@
 # TesseractLensGuard
+[![Lean 4](https://img.shields.io/badge/Lean_4-Core_Verified-blue.svg)](TesseractLens_Starter.lean)
 
 **TesseractLensGuard** is an open-source AI safety and steering framework designed to audit, monitor, and clamp high-dimensional vector representations across open-weights transformer models (Gemma, Qwen, Llama, DeepSeek, Mistral).
 
